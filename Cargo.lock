@@ -2289,13 +2289,13 @@ dependencies = [
 name = "laravel-rust-saml2"
 version = "0.1.0"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "flate2",
  "hex",
  "laravel-rust",
  "openssl",
- "quick-xml",
+ "quick-xml 0.42.0",
  "samael",
  "serde_json",
  "tokio",
@@ -2907,6 +2907,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "quick-xml"
+version = "0.42.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b"
+dependencies = [
+ "memchr",
+]
+
+[[package]]
 name = "quote"
 version = "1.0.47"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3211,7 +3220,7 @@ dependencies = [
  "openssl-probe 0.1.6",
  "openssl-sys",
  "pkg-config",
- "quick-xml",
+ "quick-xml 0.41.0",
  "rand 0.9.5",
  "serde",
  "thiserror",
