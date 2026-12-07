@@ -2,6 +2,10 @@
 
 # Laravel Rust Saml2
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-saml2?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-saml2/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-saml2/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-saml2/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-saml2?style=flat-square)](LICENSE.md)
+
 Multi-tenant SAML 2.0 Service Provider for [Laravel for Rust](https://laravel.com/rust): one SP, many Identity Providers (Okta, Entra ID, Google Workspace, ADFS, Keycloak...), each reached by its key in the URL. It covers:
 
 - SP-initiated login (HTTP-Redirect AuthnRequest, optionally signed) and the Assertion Consumer Service;
