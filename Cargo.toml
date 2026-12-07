@@ -1,0 +1,26 @@
+[package]
+name = "laravel-rust-saml2"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Multi-tenant SAML 2.0 Service Provider for Laravel for Rust: signed responses via samael/libxmlsec1, request tracking, replay protection, single logout"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-saml2"
+keywords = ["laravel", "laravel", "laravel-rust", "rust", "saml"]
+
+[dependencies]
+base64 = "0.22"
+chrono = "0.4"
+flate2 = "1"
+hex = "0.4"
+laravel-rust = { version = "0.2.0", default-features = false }
+openssl = "0.10"
+quick-xml = "0.41"
+samael = "0.0.22"
+serde_json = "1"
+tracing = "0.1"
+url = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
