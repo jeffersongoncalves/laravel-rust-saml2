@@ -1,5 +1,5 @@
 [package]
-name = "jg-laravel-rust-saml2"
+name = "jeffersongoncalves-laravel-rust-saml2"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"

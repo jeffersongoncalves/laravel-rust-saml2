@@ -30,7 +30,7 @@ It does not build natively on Windows. Use WSL or Docker there.
 
 ```toml
 [dependencies]
-jg-laravel-rust-saml2 = "0.1"
+jeffersongoncalves-laravel-rust-saml2 = "0.1"
 ```
 
 ```rust
