@@ -9,13 +9,13 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-saml2"
 keywords = ["laravel", "laravel", "laravel-rust", "rust", "saml"]
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 chrono = "0.4"
 flate2 = "1"
 hex = "0.4"
 laravel-rust = { version = "0.2.0", default-features = false }
 openssl = "0.10"
-quick-xml = "0.41"
+quick-xml = "0.42"
 samael = "0.0.22"
 serde_json = "1"
 tracing = "0.1"
