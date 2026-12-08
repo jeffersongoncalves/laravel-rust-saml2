@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-saml2"
+name = "jg-laravel-rust-saml2"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Multi-tenant SAML 2.0 Service Provider for Laravel for Rust: sign
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-saml2"
 keywords = ["laravel", "laravel", "laravel-rust", "rust", "saml"]
+
+[lib]
+name = "laravel_rust_saml2"
 
 [dependencies]
 base64 = "0.23"
