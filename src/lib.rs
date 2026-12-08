@@ -969,8 +969,9 @@ fn require_root(xml: &str, local: &str) -> Result<()> {
     loop {
         match reader.read_resolved_event() {
             Ok((namespace, XmlEvent::Start(element) | XmlEvent::Empty(element))) => {
-                let protocol = matches!(namespace, ResolveResult::Bound(ns) if ns.as_ref() == PROTOCOL_NS.as_bytes());
-                return if protocol && element.local_name().as_ref() == local.as_bytes() {
+                let protocol =
+                    matches!(namespace, ResolveResult::Bound(ns) if ns.as_ref() == PROTOCOL_NS);
+                return if protocol && element.local_name().as_ref() == local {
                     Ok(())
                 } else {
                     Err(rejected(format!("Expected a {local}.")))
