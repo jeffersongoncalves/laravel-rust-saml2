@@ -18,7 +18,7 @@ flate2 = "1"
 hex = "0.4"
 laravel-rust = { version = "0.4.0", default-features = false }
 openssl = "0.10"
-quick-xml = "0.42"
+quick-xml = "0.43"
 samael = "0.0.22"
 serde_json = "1"
 tracing = "0.1"
